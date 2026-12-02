@@ -90,6 +90,34 @@ flowchart TD
 | CMake | Build configuration |
 | NVS | Persistent storage initialization |
 
+## Project Files
+
+- `firmware/client/` — BLE Mesh Provisioner and Sensor Client
+- `firmware/server/` — BLE Mesh Sensor Server
+- `main/` — Firmware source and component configuration
+- `sdkconfig.defaults` — ESP-IDF default configuration
+
+## Build and Flash
+
+### Sensor Server
+
+```bash
+cd firmware/server
+idf.py build
+idf.py flash monitor
+```
+
+### Provisioner and Sensor Client
+
+```bash
+cd firmware/client
+idf.py build
+idf.py flash monitor
+```
+
+ESP-IDF must be installed and configured before building.
+Select the appropriate target and serial port for each device.
+
 ## Security and Limitations
 
 - Fixed application keys are intended for demonstration only.
