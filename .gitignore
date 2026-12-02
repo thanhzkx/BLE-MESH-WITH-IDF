@@ -1,0 +1,21 @@
+# ESP-IDF generated files
+build/
+managed_components/
+sdkconfig.old
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Compiled binaries
+*.o
+*.elf
+*.bin
+*.map
+
+# Temporary files
+*.tmp
+*.log
+~$*
+Thumbs.db
+.DS_Store
